@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Captura ilustrativa del proyecto Eco Turismo Experiencial</title>
+  <desc id="desc">Panel web de ecoturismo con alojamientos, filtros, mapa y reservas.</desc>
+  <rect width="960" height="600" fill="#edf6ef"/>
+  <rect x="74" y="58" width="812" height="484" rx="18" fill="#ffffff" stroke="#cfe1d5" stroke-width="4"/>
+  <rect x="74" y="58" width="812" height="68" rx="18" fill="#1f7a4d"/>
+  <circle cx="123" cy="92" r="18" fill="#b9e7c5"/>
+  <path d="M123 78c17 15 13 34 0 45-13-11-17-30 0-45z" fill="#1f7a4d"/>
+  <rect x="160" y="84" width="170" height="16" rx="8" fill="#ffffff"/>
+  <rect x="646" y="82" width="76" height="20" rx="10" fill="#d5f0dd"/>
+  <rect x="742" y="82" width="98" height="20" rx="10" fill="#d5f0dd"/>
+  <rect x="118" y="168" width="300" height="54" rx="10" fill="#f6f8f6" stroke="#d9e7dd" stroke-width="3"/>
+  <rect x="450" y="168" width="126" height="54" rx="10" fill="#f6f8f6" stroke="#d9e7dd" stroke-width="3"/>
+  <rect x="598" y="168" width="126" height="54" rx="10" fill="#f6f8f6" stroke="#d9e7dd" stroke-width="3"/>
+  <rect x="746" y="168" width="94" height="54" rx="10" fill="#1f7a4d"/>
+  <rect x="122" y="264" width="210" height="196" rx="14" fill="#ffffff" stroke="#d9e7dd" stroke-width="3"/>
+  <rect x="122" y="264" width="210" height="92" rx="14" fill="#b9e7c5"/>
+  <circle cx="175" cy="316" r="26" fill="#1f7a4d"/>
+  <path d="M144 355c20-42 61-54 94-28 14 11 27 16 49 8v21H144z" fill="#5aa572"/>
+  <rect x="148" y="382" width="142" height="14" rx="7" fill="#153d2c"/>
+  <rect x="148" y="410" width="116" height="12" rx="6" fill="#6b7870"/>
+  <rect x="148" y="438" width="78" height="16" rx="8" fill="#d98232"/>
+  <rect x="374" y="264" width="210" height="196" rx="14" fill="#ffffff" stroke="#d9e7dd" stroke-width="3"/>
+  <rect x="374" y="264" width="210" height="92" rx="14" fill="#d9eff5"/>
+  <circle cx="423" cy="314" r="24" fill="#2f89a2"/>
+  <path d="M398 356c22-34 54-41 84-17 18 14 37 15 68 2v15H398z" fill="#6ab39f"/>
+  <rect x="400" y="382" width="132" height="14" rx="7" fill="#153d2c"/>
+  <rect x="400" y="410" width="108" height="12" rx="6" fill="#6b7870"/>
+  <rect x="400" y="438" width="78" height="16" rx="8" fill="#d98232"/>
+  <rect x="626" y="264" width="210" height="196" rx="14" fill="#ffffff" stroke="#d9e7dd" stroke-width="3"/>
+  <rect x="652" y="292" width="158" height="140" rx="12" fill="#eef4f1"/>
+  <path d="M672 395l42-42 34 30 42-58" fill="none" stroke="#1f7a4d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="714" cy="353" r="12" fill="#d98232"/>
+  <circle cx="748" cy="383" r="12" fill="#d98232"/>
+  <circle cx="790" cy="325" r="12" fill="#d98232"/>
+  <rect x="660" y="448" width="132" height="16" rx="8" fill="#153d2c"/>
+</svg>
